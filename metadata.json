@@ -1,0 +1,6 @@
+{
+  "name": "공무원 부서 전화번호 안내",
+  "description": "대한민국 공공기관 부서 및 담당자 전화번호, 직급, 담당업무 실시간 검색 안내망",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
